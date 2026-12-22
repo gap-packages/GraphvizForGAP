@@ -48,7 +48,7 @@
 
 #! @Section A first example
 #! Here's an example of how to use the &GAPGraphviz; package, to construct a
-#! &DOT; representation of a finite state automata. This example is taken from
+#! &DOT; representation of a finite state automaton. This example is taken from
 #! <URL>https://graphviz.readthedocs.io/en/stable/examples.html</URL> or
 #! <URL>https://graphviz.org/Gallery/directed/fsm.html</URL>.
 #!
@@ -205,7 +205,7 @@ DeclareCategory("IsGraphvizEdge", IsGraphvizNodeOrEdge);
 #! @GroupTitle Creating a new &GAPGraphviz; graphs
 #! @Arguments name
 #! @Returns a &GAPGraphviz; graph.
-#! @Description These operations create a new &GAPGraphviz; graph objects.
+#! @Description These operations create new &GAPGraphviz; graph objects.
 #!
 #! In the first form, the created &GAPGraphviz; graph object has name
 #! <A>name</A>. In the second form, the constructed &GAPGraphviz; graph
@@ -247,7 +247,7 @@ DeclareOperation("GraphvizGraph", []);
 #! @GroupTitle Creating a new &GAPGraphviz; digraphs
 #! @Arguments name
 #! @Returns a &GAPGraphviz; digraph
-#! @Description These operations create a new &GAPGraphviz; digraph objects.
+#! @Description These operations create new &GAPGraphviz; digraph objects.
 #!
 #! In the first form, the created &GAPGraphviz; digraph object has name
 #! <A>name</A>. In the second form, the constructed &GAPGraphviz; digraph
@@ -285,7 +285,7 @@ DeclareOperation("GraphvizDigraph", []);
 
 #! @Section Getters for any object
 #! This section covers the operations for getting information about
-#! &GAPGraphviz; any object.
+#! any &GAPGraphviz; object.
 
 #! @Arguments obj
 #! @Returns a string
@@ -322,14 +322,14 @@ DeclareOperation("GraphvizAttrs", [IsGraphvizObject]);
 #! @Description
 #! This operation returns a record whose components are the names of the nodes
 #! declared within <A>gv</A> but not in its subgraphs or contexts. If
-#! <C>name</C> is variable containing the name of a node in <A>gv</A>, then
+#! <C>name</C> is a variable containing the name of a node in <A>gv</A>, then
 #! <C>gv.(name)</C> is the actual &GraphvizForGAP; node object with that name
 #! belonging to <Ref Filt="IsGraphvizNode" Label="for IsGraphvizNodeOrEdge"/>.
 #!
 #! See also <Ref Oper="GraphvizNode"
 #! Label="for IsGraphvizGraphDigraphOrContext, IsObject"/>
 #! for an alternative way of accessing the
-#! nodes in &GraphvizForGAP; object, including all subgraphs and contexts.
+#! nodes in a &GraphvizForGAP; object, including all subgraphs and contexts.
 #! @BeginExampleSession
 #! gap> gv := GraphvizDigraph();
 #! <graphviz digraph with 0 nodes and 0 edges>
@@ -371,7 +371,7 @@ DeclareOperation("GraphvizNode", [IsGraphvizGraphDigraphOrContext, IsObject]);
 #! @Arguments gv
 #! @Returns the number of nodes in a &GAPGraphviz; object.
 #!
-#! @Description This operations returns the number of nodes in the
+#! @Description This operation returns the number of nodes in the
 #! &GAPGraphviz; graph, digraph, or context <A>gv</A>.
 #! @BeginExampleSession
 #! @EndExampleSession
@@ -479,7 +479,7 @@ DeclareOperation("GraphvizSetName",
 #! @Returns a &GAPGraphviz; node object
 #! @Description The operation adds a node to the graph.
 #! If a node with the same name is already present the operation fails.
-#! What constitute a valid <A>node</A> name is found at
+#! What constitutes a valid <A>node</A> name is found at
 #! https://graphviz.org/doc/info/lang.html
 #! @BeginExampleSession
 #! gap> gv := GraphvizGraph();
@@ -536,7 +536,7 @@ DeclareOperation("GraphvizAddSubgraph", [IsGraphvizGraphDigraphOrContext]);
 #! @Arguments graph, name
 #! @Returns a &GAPGraphviz; context object
 #! @Description Adds a context to a graph.
-#! A context can be thought as being similar to a subgraph
+#! A context can be thought of as being similar to a subgraph
 #! when manipulating it in this package.
 #! However, when rendered contexts do not
 #! create a <K>subgraph</K> in outputted <K>DOT</K> code.

@@ -50,7 +50,7 @@
 #!   <Item>
 #!     this should be a string representing the name of the directory in
 #!     <C>path</C> where you want <C>Splash</C> to do its work. This function
-#!     will create this directory if does not already exist. <P/>
+#!     will create this directory if it does not already exist. <P/>
 #!
 #!     The default value of this option is <C>"tmp.viz"</C> if the option
 #!     <C>path</C> is present, and the result of
